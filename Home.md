@@ -1,4 +1,25 @@
 # Performance Test Results
+## BigTable
+```text
+min: 1.458609ms
+max: 320.054769ms
+median: 10.549147ms
+25th percentile: 6.084617ms
+50th percentile: 10.549136ms
+75th percentile: 19.117335ms
+95th percentile: 41.531801ms
+99th percentile: 58.489453ms
+2019/01/20 13:38:00 Writes (197950 ok / 197950 tries):
+min: 1.688993ms
+max: 355.3205ms
+median: 10.949532ms
+25th percentile: 6.288974ms
+50th percentile: 10.94948ms
+75th percentile: 19.557613ms
+95th percentile: 42.032972ms
+99th percentile: 59.638286ms
+```
+
 ## Cloud SQL
 ```text
 Reads (64379 ok / 64379 tries):
