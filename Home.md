@@ -1,6 +1,7 @@
 # Performance Test Results
 ## BigTable
 ```text
+Reads (198662 ok / 198662 tries):
 min: 1.458609ms
 max: 320.054769ms
 median: 10.549147ms
@@ -9,7 +10,7 @@ median: 10.549147ms
 75th percentile: 19.117335ms
 95th percentile: 41.531801ms
 99th percentile: 58.489453ms
-2019/01/20 13:38:00 Writes (197950 ok / 197950 tries):
+Writes (197950 ok / 197950 tries):
 min: 1.688993ms
 max: 355.3205ms
 median: 10.949532ms
@@ -31,7 +32,7 @@ median: 28.371152ms
 75th percentile: 40.503493ms
 95th percentile: 68.456718ms
 99th percentile: 84.023685ms
-2019/01/20 13:00:56 Writes (64509 ok / 64509 tries):
+Writes (64509 ok / 64509 tries):
 min: 577.529µs
 max: 724.173845ms
 median: 52.707136ms
